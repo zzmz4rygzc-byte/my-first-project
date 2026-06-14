@@ -5,8 +5,8 @@ This is a simple project to practise using GitHub.
 ## Features
 
 - Easy to read
-- Easy to contribut to
-- Great for beginers
+- Easy to contribute to
+- Great for beginners
 
 ## Getting Started
 
